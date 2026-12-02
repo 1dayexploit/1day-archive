@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-124827` | Django Software Foundation | Django 5.2.0-5.2.19, 6.0.0-6.0.10, 6.1.0-6.1.3 | Arbitrary File Write | High | [Read](./analyses/cve-2026-124827-django-arbitrary-file-write/) |
 | `CVE-2026-133325` | Apache Software Foundation | Apache Tomcat 9.0.124, 10.1.62, 11.0.28-11.0.29 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-133325-tomcat-cluster-auth-bypass/) |
 | `CVE-2026-94482` | Vercel | Next.js 13.0.0-16.4.0 (App Router) | Denial of Service | High | [Read](./analyses/cve-2026-94482-nextjs-server-actions-dos/) |
 | `CVE-2026-101296` | Apache Software Foundation | Apache Tomcat 9.0.0-9.0.122, 10.1.0-10.1.60, 11.0.0-11.0.26 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-101296-tomcat-jndirealm-auth-bypass/) |
