@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-115689` | Apache Software Foundation | Apache Camel camel-netty-http 4.0.0-4.24.0 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-115689-apache-camel-auth-bypass/) |
 | `CVE-2026-144233` | RabbitMQ Ltd | RabbitMQ 4.2.9-4.4.0 | Authentication Bypass | High | [Read](./analyses/cve-2026-144233-rabbitmq-oauth-auth-bypass/) |
 | `CVE-2026-124827` | Django Software Foundation | Django 5.2.0-5.2.19, 6.0.0-6.0.10, 6.1.0-6.1.3 | Arbitrary File Write | High | [Read](./analyses/cve-2026-124827-django-arbitrary-file-write/) |
 | `CVE-2026-133325` | Apache Software Foundation | Apache Tomcat 9.0.124, 10.1.62, 11.0.28-11.0.29 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-133325-tomcat-cluster-auth-bypass/) |
