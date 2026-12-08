@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-109618` | PHP Foundation | PHP 5.4.0 - 8.2.34, 8.3.35, 8.4.26, 8.5.11 | Use-After-Free / RCE | Critical | [Read](./analyses/cve-2026-109618-php-php2shell-rce/) |
 | `CVE-2026-141455` | Xylus Themes | WP Event Aggregator 1.9.5 | RCE / Code Injection | Critical | [Read](./analyses/cve-2026-141455-wp-event-aggregator-rce/) |
 | `CVE-2026-93646` | Zimbra | Zimbra Collaboration Suite 10.1.16 - 10.1.20 | Improper Authorization | Critical | [Read](./analyses/cve-2026-93646-zimbra-onlyoffice-auth-bypass-rce/) |
 | `CVE-2026-115689` | Apache Software Foundation | Apache Camel camel-netty-http 4.0.0-4.24.0 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-115689-apache-camel-auth-bypass/) |
