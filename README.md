@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-137827` | Apache | HTTP Server `mod_http2` 2.4.17 - 2.4.71 | Data Race / Heap Corruption (CWE-362) | Critical | [Read](./analyses/cve-2026-137827-apache-httpd-mod-http2-reverse-dns-data-race/) |
 | `CVE-2026-142748` | Microsoft | IIS 10 + ASP.NET Framework 4.x (targetFramework < 4.6.2) | Pre-Auth RCE (chained logic gadgets) | Critical | [Read](./analyses/cve-2026-142748-nemesiis-iis-aspnet-preauth-rce/) |
 | `CVE-2026-109618` | PHP Foundation | PHP 5.4.0 - 8.2.34, 8.3.35, 8.4.26, 8.5.11 | Use-After-Free / RCE | Critical | [Read](./analyses/cve-2026-109618-php-php2shell-rce/) |
 | `CVE-2026-141455` | Xylus Themes | WP Event Aggregator 1.9.5 | RCE / Code Injection | Critical | [Read](./analyses/cve-2026-141455-wp-event-aggregator-rce/) |
