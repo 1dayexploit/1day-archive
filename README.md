@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-120164` | SAP | Kyma API Gateway 3.12.1 and earlier | Authorization Bypass | Critical | [Read](./analyses/cve-2026-120164-kyma-api-gateway-auth-bypass/) |
 | `CVE-2026-137827` | Apache Software Foundation | Apache HTTP Server 2.4.17-2.4.71 (mod_http2) | Memory Corruption (Heap) | Critical | [Read](./analyses/cve-2026-137827-apache-httpd-heap-corruption/) |
 | `CVE-2026-142748` | Microsoft | IIS 10 + ASP.NET Framework 4.x (targetFramework < 4.6.2) | Pre-Auth RCE (chained logic gadgets) | Critical | [Read](./analyses/cve-2026-142748-nemesiis-iis-aspnet-preauth-rce/) |
 | `CVE-2026-109618` | PHP Foundation | PHP 5.4.0 - 8.2.34, 8.3.35, 8.4.26, 8.5.11 | Use-After-Free / RCE | Critical | [Read](./analyses/cve-2026-109618-php-php2shell-rce/) |
