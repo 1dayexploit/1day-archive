@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-154269` | Drupal | Drupal core 11.0.0-11.4.14, 11.5.0, 12.0.0, <10.6.24 | Broken Access Control / Information Disclosure | Critical | [Read](./analyses/cve-2026-154269-drupal-json-api-access-control-bypass/) |
 | `CVE-2026-135902` | Apache Software Foundation | Apache Tomcat 8.5.71-11.0.29 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-135902-apache-tomcat-auth-bypass/) |
 | `CVE-2026-127507` | Oracle | Database Server XML DB 19.3-19.32 / 21.3-21.24 / 23.4.0-23.26.3 | Pre-Auth OOB Write → verified RCE (CWE-787) | Critical | [Read](./analyses/cve-2026-127507-oracle-xdb-pre-auth-oob-write/) |
 | `CVE-2026-120164` | SAP | Kyma API Gateway 3.12.1 and earlier | Authorization Bypass | Critical | [Read](./analyses/cve-2026-120164-kyma-api-gateway-auth-bypass/) |
