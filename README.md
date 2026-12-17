@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-150691` | PHP Group | PHP 8.2 < 8.2.37, 8.3.0-8.3.37, 8.4.0-8.4.28, 8.5.0-8.5.13, 8.6.0 | Memory Corruption | Critical | [Read](./analyses/cve-2026-150691-php-opcache-jit-memory-corruption/) |
 | `CVE-2026-128988` | The PHP Group | PHP 8.2.0-8.6.0 | OS Command Injection | Critical | [Read](./analyses/cve-2026-128988-php-escapeshellcmd-bypass/) |
 | `CVE-2026-151070` | PHP Foundation | PHP ext/mysqlnd | SQL Injection | Critical | [Read](./analyses/cve-2026-151070-php-mysqlnd-gb18030-sqli/) |
 | `CVE-2026-154269` | Drupal | Drupal core 11.0.0-11.4.14, 11.5.0, 12.0.0, <10.6.24 | Broken Access Control / Information Disclosure | Critical | [Read](./analyses/cve-2026-154269-drupal-json-api-access-control-bypass/) |
