@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-156569` | Webmin | Webmin through 2.680 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-156569-webmin-pre-auth-rce/) |
 | `CVE-2026-123633` | nginx | nginx 1.19.7 - 1.31.8 | Use-After-Free | High | [Read](./analyses/cve-2026-123633-nginx2root-http2-uaf/) |
 | `CVE-2026-143945` | Node.js Foundation | Node.js 26.0.0-26.15.0 | Use-After-Free | Critical | [Read](./analyses/cve-2026-143945-nodejs-json-parse-uaf/) |
 | `CVE-2026-151113` | PHP Foundation | PHP 8.2.x, 8.3.x, 8.4.x, 8.5.x, 8.6.x (apache2handler) | Use-After-Free (Memory Corruption) | Critical | [Read](./analyses/cve-2026-151113-php-apache-uaf/) |
