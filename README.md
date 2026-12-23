@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-157866` | LibVNC | LibVNCServer through 0.9.15 | Heap Buffer Overflow | Critical | [Read](./analyses/cve-2026-157866-libvncserver-tight-rce/) |
 | `CVE-2026-155682` | Nextcloud GmbH | Nextcloud Server 33.x, 34.x, 35.x | Authentication Bypass | Medium | [Read](./analyses/cve-2026-155682-nextcloud-2fa-bypass/) |
 | `CVE-2026-156569` | Webmin | Webmin through 2.680 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-156569-webmin-pre-auth-rce/) |
 | `CVE-2026-123633` | nginx | nginx 1.19.7 - 1.31.8 | Use-After-Free | High | [Read](./analyses/cve-2026-123633-nginx2root-http2-uaf/) |
