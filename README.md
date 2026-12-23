@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-142621` | Grafana Labs | Grafana 13.1.0 - 13.4.0 (and 12.x with sqlExpressions toggle) | Data Race / Memory Corruption | Critical | [Read](./analyses/cve-2026-142621-grafana-sql-expression-data-race/) |
 | `CVE-2026-157866` | LibVNC | LibVNCServer through 0.9.15 | Heap Buffer Overflow | Critical | [Read](./analyses/cve-2026-157866-libvncserver-tight-rce/) |
 | `CVE-2026-155682` | Nextcloud GmbH | Nextcloud Server 33.x, 34.x, 35.x | Authentication Bypass | Medium | [Read](./analyses/cve-2026-155682-nextcloud-2fa-bypass/) |
 | `CVE-2026-156569` | Webmin | Webmin through 2.680 | Authentication Bypass | Critical | [Read](./analyses/cve-2026-156569-webmin-pre-auth-rce/) |
