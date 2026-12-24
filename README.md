@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2020-37295` | - | node-git-lib (npm: git-lib) <= 1.6.0 | Command Injection | Critical | [Read](./analyses/cve-2020-37295-git-lib-command-injection/) |
 | `CVE-2026-154786` | Open WebUI | Open WebUI 0.13.0-0.13.4 | Auth Bypass | Critical | [Read](./analyses/cve-2026-154786-open-webui-auth-bypass/) |
 | Research | Palo Alto Networks | GlobalProtect 6.x (macOS) | HIP Posture Forgery (client-side) | High | [Read](./analyses/bypassing-globalprotect-hip-posture-control-macos/) |
 | `CVE-2026-158983` | Webmin Project | Webmin <= 2.680 (miniserv) | Auth Bypass | High | [Read](./analyses/cve-2026-158983-webmin-auth-bypass-rce/) |
