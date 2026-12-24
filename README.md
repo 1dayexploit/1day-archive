@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-158983` | Webmin Project | Webmin <= 2.680 (miniserv) | Auth Bypass | High | [Read](./analyses/cve-2026-158983-webmin-auth-bypass-rce/) |
 | `CVE-2026-157312` | Proxmox Server Solutions GmbH | Proxmox VE spiceterm < 3.4.3 | Heap Buffer Overflow | Critical | [Read](./analyses/cve-2026-157312-proxmox-spiceterm-heap-buffer-overflow/) |
 | `CVE-2026-142621` | Grafana Labs | Grafana 13.1.0 - 13.4.0 (and 12.x with sqlExpressions toggle) | Data Race / Memory Corruption | Critical | [Read](./analyses/cve-2026-142621-grafana-sql-expression-data-race/) |
 | `CVE-2026-157866` | LibVNC | LibVNCServer through 0.9.15 | Heap Buffer Overflow | Critical | [Read](./analyses/cve-2026-157866-libvncserver-tight-rce/) |
