@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-160093` | OpenSign Labs | OpenSign < 3.3.1 | Missing Authorization / Auth Bypass | Critical | [Read](./analyses/cve-2026-160093-opensign-auth-bypass/) |
 | `CVE-2026-159537` | Argo Project | Argo CD 2.8.0-3.6.2 | Stored XSS | High | [Read](./analyses/cve-2026-159537-argo-cd-stored-xss/) |
 | `CVE-2026-159452` | SQLite | SQLite < 3.55.0 | Heap Buffer Overflow | High | [Read](./analyses/cve-2026-159452-sqlite-fts5-heap-oob-write/) |
 | `CVE-2020-37295` | - | node-git-lib (npm: git-lib) <= 1.6.0 | Command Injection | Critical | [Read](./analyses/cve-2020-37295-git-lib-command-injection/) |
