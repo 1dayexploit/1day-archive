@@ -32,6 +32,7 @@ Each analysis contains:
 
 | CVE | Vendor | Product | Class | Severity | Write-up |
 |-----|--------|---------|-------|----------|----------|
+| `CVE-2026-159562` | Argoproj | Argo CD 1.8.0-3.6.6 | Path Traversal (Symlink into .git) | Critical | [Read](./analyses/cve-2026-159562-argo-cd-symlink-rce/) |
 | `CVE-2026-160086` | Authentik Security GmbH | authentik proxy outpost (nginx forward-auth) 2026.5.x and 2026.8.x | Authentication Bypass | Critical | [Read](./analyses/cve-2026-160086-authentik-nginx-auth-bypass/) |
 | `CVE-2026-160093` | OpenSign Labs | OpenSign < 3.3.1 | Missing Authorization / Auth Bypass | Critical | [Read](./analyses/cve-2026-160093-opensign-auth-bypass/) |
 | `CVE-2026-159537` | Argo Project | Argo CD 2.8.0-3.6.2 | Stored XSS | High | [Read](./analyses/cve-2026-159537-argo-cd-stored-xss/) |
